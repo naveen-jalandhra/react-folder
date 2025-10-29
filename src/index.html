@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <!-- font cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <nav class="border w-full box-border  header-background  p-5 h-18 md:h-28 flex items-center justify-between">
+        <div class="w-auto h-13 md:h-18 "><img src="../public/news.png" alt="logo" class="w-full h-full object-cover">
+        </div>
+        <div class="hidden md:flex ">
+            <ul class="uppercase flex gap-6 items-center justify-between">
+                <li class="flex-wrap flex items-center justify-center">
+                    <a href="#">
+                        <p class="text-wrap">ipl</p>
+                    </a>
+                </li>
+                <li class="flex-wrap">
+                    <a href="#">
+                        <p class="text-wrap">finance</p>
+                    </a>
+                </li>
+                <li class="flex-wrap">
+                    <a href="#">
+                        <p class="text-wrap">politics</p>
+                    </a>
+                </li>
+                <li class="flex-wrap">
+                    <a href="#">
+                        <p class="text-wrap">technology</p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class=" hidden w-fit h-fit border rounded-[8px] md:flex items-center justify-center"><input
+                class="w-[300px] h-10 border-0 p-2 text-[20px] rosegold focus:outline-0" type="text"
+                placeholder="search artical..."><button
+                class="w-10 h-10 box-border border-l rounded-[8px] border-0"><img class="w-full h-full object-fill"
+                    src="../public/image.png" alt="search icon"></button>
+        </div>
+        <div class="sm:flex lg:hidden md:hidden"><i class="fa-solid fa-bars fa-xl"></i></div>
+    </nav>
+    <section class="artical-section w-full h-auto flex-wrap  flex items-start justify-around  sm:mt-0 md:mt-10">
+
+    </section>
+    <footer class="bg-gray-900 text-gray-300 px-6 py-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Logo & About -->
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-3">NewsPulse</h2>
+                <p class="text-sm text-gray-400">
+                    Stay updated with the latest breaking news and in-depth analysis from
+                    around the world — all in one place.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white">Home</a></li>
+                    <li><a href="#" class="hover:text-white">World</a></li>
+                    <li><a href="#" class="hover:text-white">Business</a></li>
+                    <li><a href="#" class="hover:text-white">Technology</a></li>
+                    <li><a href="#" class="hover:text-white">Sports</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">Contact</h3>
+                <ul class="text-sm space-y-2">
+                    <li>Email: <a href="mailto:contact@newspulse.com" class="hover:text-white">contact@newspulse.com</a>
+                    </li>
+                    <li>Phone: +1 800 123 4567</li>
+                    <li>Address: 123 Media Street, New York</li>
+                </ul>
+            </div>
+
+            <!-- Social Media -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i> Twitter</a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 mt-10 pt-4 text-center text-sm text-gray-500">
+            © 2025 NewsPulse. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
